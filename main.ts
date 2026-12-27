@@ -5,8 +5,8 @@ import { fileURLToPath } from "node:url";
 const ENTRY =
   "I died at 12% because at 9:41 you told Mia 'five more minutes' — 214 reels ago. One of us keeps promises.";
 
-// No explicit character cap in the brief; target 100-125 characters, one line.
-const LIMIT = 125;
+// Gate: entry.txt must be 1-140 characters, one line.
+const LIMIT = 140;
 
 if (ENTRY.length > LIMIT) {
   throw new Error(`Entry is ${ENTRY.length} characters; limit is ${LIMIT}.`);
